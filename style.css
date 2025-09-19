@@ -1,0 +1,255 @@
+/* ===== Global Styles ===== */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: 'Open Sans', sans-serif;
+  background-color: #fffaf6;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ===== Header ===== */
+header {
+  background: #fff;
+  border-bottom: 2px solid #f8d7da;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+header .logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 28px;
+  font-weight: 600;
+  color: #a23e48;
+}
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+nav a:hover { color: #a23e48; }
+
+/* ===== Hero ===== */
+.hero {
+  height: 90vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  text-align: center;
+  position: relative;
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(162, 62, 72, 0.5); /* rose overlay */
+}
+.hero h1, .hero p, .hero .btn {
+  position: relative;
+  z-index: 2;
+}
+.hero h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+.hero p {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+.btn {
+  display: inline-block;
+  background: #d4af37;
+  color: #fff;
+  padding: 12px 28px;
+  border-radius: 25px;
+  font-size: 16px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+.btn:hover { background: #a23e48; }
+
+/* ===== Sections ===== */
+section {
+  padding: 60px 10%;
+  text-align: center;
+}
+section h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #a23e48;
+}
+section p {
+  max-width: 700px;
+  margin: 0 auto 20px;
+  color: #555;
+}
+.btn.small {
+  padding: 8px 18px;
+  font-size: 14px;
+}
+
+/* ===== Services Grid ===== */
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-top: 20px;
+}
+.service-box {
+  background: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.3s;
+}
+.service-box:hover { transform: translateY(-5px); }
+.service-box h3 {
+  color: #a23e48;
+  margin-top: 10px;
+}
+
+/* ===== Gallery Preview ===== */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+.gallery-grid img {
+  width: 100%;
+  border-radius: 12px;
+  transition: transform 0.3s;
+}
+.gallery-grid img:hover { transform: scale(1.05); }
+
+/* ===== Testimonials ===== */
+.testimonial-box {
+  background: #f8d7da;
+  border-left: 5px solid #a23e48;
+  margin: 20px auto;
+  padding: 20px;
+  max-width: 600px;
+  border-radius: 10px;
+  font-style: italic;
+}
+
+/* ===== Footer ===== */
+footer {
+  background: #a23e48;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+
+/* ===== Contact Form (Normal, Simple) ===== */
+.contact-form {
+  max-width: 700px;
+  margin: 30px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.contact-form button {
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background: #c94f7c;
+  color: #fff;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background: #a93d64;
+}
+
+/* ===== Consultation Form (Attractive Wedding Style) ===== */
+.consultation-form {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 40px;
+  background: #fffafc url('https://www.transparenttextures.com/patterns/white-floral.png');
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  border: 3px solid #f7cad0;
+  position: relative;
+}
+
+.consultation-form::before {
+  content: "💍";
+  font-size: 40px;
+  position: absolute;
+  top: -25px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #fffafc;
+  padding: 5px 15px;
+  border-radius: 50%;
+  border: 3px solid #f7cad0;
+}
+
+.consultation-form h3 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-family: 'Dancing Script', cursive;
+  font-size: 28px;
+  color: #b43f6a;
+}
+
+.consultation-form input,
+.consultation-form textarea,
+.consultation-form select {
+  padding: 14px;
+  border: 1px solid #f1b6c9;
+  border-radius: 10px;
+  font-size: 16px;
+  background: #fff;
+  transition: all 0.3s ease;
+}
+
+.consultation-form input:focus,
+.consultation-form textarea:focus,
+.consultation-form select:focus {
+  border-color: #c94f7c;
+  box-shadow: 0 0 8px rgba(201, 79, 124, 0.3);
+  outline: none;
+}
+
+.consultation-form button {
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #c94f7c, #e69ca3);
+  color: #fff;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.4s ease;
+}
+
+.consultation-form button:hover {
+  background: linear-gradient(135deg, #b43f6a, #d87d92);
+  transform: scale(1.05);
+}
